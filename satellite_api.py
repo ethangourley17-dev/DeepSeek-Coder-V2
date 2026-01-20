@@ -9,6 +9,9 @@ def fetch_google_static_map(lat, lon, api_key, zoom=18, size="640x640", maptype=
     """
     Fetch a static satellite map from Google Maps Static API
     
+    NOTE: This is a stub implementation. Parameters are defined for API compatibility
+    but not yet used. Actual Google Maps API integration needs to be implemented.
+    
     Args:
         lat: Latitude coordinate
         lon: Longitude coordinate

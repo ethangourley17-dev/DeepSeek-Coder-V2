@@ -3,6 +3,15 @@ Measurement Engine module containing cost estimation and analysis classes
 This is a stub implementation that needs to be completed with actual business logic.
 """
 
+# Cost calculation constants
+REMOVAL_COST_PER_SQFT = 1.5  # Cost per square foot for roof removal
+MATERIAL_COST_PER_SQFT = 4.0  # Cost per square foot for materials
+LABOR_COST_PER_SQFT = 3.5  # Cost per square foot for labor
+
+# Solar calculation constants
+SOLAR_PANEL_EFFICIENCY = 0.75  # 75% efficiency factor for solar generation
+ELECTRICITY_COST_PER_KWH = 0.12  # Average electricity cost per kWh in USD
+
 
 class DamageAssessor:
     """Assess roof damage and determine severity factors"""
@@ -49,12 +58,12 @@ class CostEstimator:
         Returns:
             Dictionary with cost breakdown
         """
-        # Basic cost calculations (placeholder values)
+        # Basic cost calculations using constants
         squares = roof_area_sqft / 100
         
-        removal_cost = roof_area_sqft * 1.5 * removal_multiplier
-        material_cost = roof_area_sqft * 4.0 * pitch_factor
-        labor_cost = roof_area_sqft * 3.5 * pitch_factor
+        removal_cost = roof_area_sqft * REMOVAL_COST_PER_SQFT * removal_multiplier
+        material_cost = roof_area_sqft * MATERIAL_COST_PER_SQFT * pitch_factor
+        labor_cost = roof_area_sqft * LABOR_COST_PER_SQFT * pitch_factor
         total_cost = removal_cost + material_cost + labor_cost
         
         return {
@@ -141,10 +150,9 @@ class ROIAnalyzer:
         Returns:
             Dictionary with solar ROI calculations
         """
-        # Simplified solar calculations
-        # Assuming $0.12 per kWh average electricity cost
-        annual_generation_kwh = solar_capacity_kw * annual_sunlight_hours * 0.75  # 75% efficiency
-        annual_savings = annual_generation_kwh * 0.12
+        # Solar calculations using constants
+        annual_generation_kwh = solar_capacity_kw * annual_sunlight_hours * SOLAR_PANEL_EFFICIENCY
+        annual_savings = annual_generation_kwh * ELECTRICITY_COST_PER_KWH
         ten_year_savings = annual_savings * 10
         
         return {

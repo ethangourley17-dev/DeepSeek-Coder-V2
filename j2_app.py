@@ -65,7 +65,7 @@ if page == "Calculator":
         # IMPORTANT: Replace with your actual Google Maps API Key
         google_maps_api_key = st.text_input("Google Maps API Key", type="password")
         if not google_maps_api_key:
-            google_maps_api_key = "AIzaSyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" # Fallback placeholder
+            google_maps_api_key = "" # Empty string to prevent invalid API calls
 
     with st.sidebar.expander("Roof Measurements", expanded=True):
         roof_area_sqft = st.number_input("Total Area (sq ft)", value=3400, min_value=100, step=50)

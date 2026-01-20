@@ -8,6 +8,10 @@ def fetch_solar_potential(lat, lon, api_key):
     """
     Fetch solar potential data from Google Solar API
     
+    NOTE: This is a stub implementation. The api_key parameter is defined for
+    API compatibility but not yet used. Actual Google Solar API integration
+    needs to be implemented.
+    
     Args:
         lat: Latitude coordinate
         lon: Longitude coordinate
