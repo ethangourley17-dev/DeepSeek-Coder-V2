@@ -1,0 +1,11 @@
+# Core dependencies for j2_app.py
+streamlit>=1.28.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+
+# Note: The following custom modules need to be implemented:
+# - satellite_api
+# - solar_api
+# - measurement_engine (CostEstimator, MaterialComparator, ROIAnalyzer, DamageAssessor)
+# - report_builder (ReportBuilder)
+# - job_manager (JobManager)
